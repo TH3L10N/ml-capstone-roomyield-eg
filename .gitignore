@@ -12,6 +12,7 @@ From_Data_to_Business_ML_Capstone_Guide.pdf
 
 # Python & Jupyter artifacts
 __pycache__/
+*.pyc
 *.py[cod]
 *$py.class
 .ipynb_checkpoints/
